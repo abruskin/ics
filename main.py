@@ -6,6 +6,7 @@
 
 from googleapiclient.discovery import build
 import re
+import os
 from datetime import datetime, timedelta
 from calendar_link import CalendarEvent, CalendarGenerator
 from zoneinfo import ZoneInfo
@@ -13,7 +14,7 @@ from zoneinfo import ZoneInfo
 link_list = []
 prep = []
 
-API_KEY = ""
+API_KEY = os.getenv("GOOGLE_YOUTUBE_DATA_API_KEY")
 YOUTUBE_URL = "https://www.youtube.com/watch?v=NbvPuFMxkNE"
 
 def get_list():
